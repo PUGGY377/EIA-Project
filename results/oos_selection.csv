@@ -1,0 +1,3 @@
+commodity,window,model,threshold,hold,configs_searched,train_sharpe,train_trades,test_sharpe,test_trades,test_total_return_%,test_hit_rate_%
+crude,rolling,seasonal,1.5,3,48,0.585275231770125,56,-0.30936112682075445,37,-45.23120278428453,45.94594594594595
+gas,rolling,seasonal,1.0,5,58,0.5322390765757835,85,-0.3138784614810491,57,-76.02382877573659,47.368421052631575

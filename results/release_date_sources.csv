@@ -1,0 +1,5 @@
+date_source,crude,gas
+eia_archive,795,0
+rule_standard,72,723
+rule_holiday,10,148
+eia_schedule,0,8

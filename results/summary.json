@@ -1,0 +1,18 @@
+{
+  "price_crosscheck": {
+    "crude": {
+      "overlap_days": 3573,
+      "return_corr": 0.9999503007524576,
+      "share_days_level_diff_gt_0.5pct": 0.000279876854184159
+    },
+    "gas": {
+      "overlap_days": 3571,
+      "return_corr": 0.9999461651768186,
+      "share_days_level_diff_gt_0.5pct": 0.0002800336040324839
+    }
+  },
+  "n_events": {
+    "crude": 877,
+    "gas": 879
+  }
+}

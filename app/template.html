@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory Surprise Log</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header class="bar">
+  <h1>Inventory Surprise Log</h1>
+  <div class="seg" id="commodity" role="group" aria-label="Commodity">
+    <button data-v="crude">WTI crude</button><button data-v="gas">Henry Hub gas</button>
+  </div>
+  <label class="pick">Expectation
+    <select id="signal">
+      <option value="rf">Forecast, rolling 3 years</option>
+      <option value="rs">Seasonal, 5-year average</option>
+      <option value="ef">Forecast, all past data</option>
+      <option value="es">Seasonal, all past scaling</option>
+    </select>
+  </label>
+  <label class="check"><input type="checkbox" id="inferred"> Confirmed dates only</label>
+  <div class="range"><span id="rangeText"></span><button id="resetRange">Whole log</button></div>
+</header>
+
+<div class="work">
+  <aside class="log" aria-label="Log of all reports">
+    <div class="loghead" id="loghead"></div>
+    <div class="logbody" id="logbody">
+      <canvas id="logcanvas"></canvas>
+      <div class="shade" id="shadeTop"></div><div class="shade" id="shadeBot"></div>
+      <div class="handle" id="hTop" tabindex="0" role="slider" aria-label="Start of range"></div>
+      <div class="handle" id="hBot" tabindex="0" role="slider" aria-label="End of range"></div>
+      <div class="cursor" id="logcursor"></div>
+    </div>
+    <p class="loghelp">Drag down the log to mark a period. Click a line to open that report.</p>
+  </aside>
+
+  <main>
+    <nav class="tabs" role="tablist" aria-label="Views">
+      <button role="tab" data-v="reaction" id="tab-reaction">Reaction</button>
+      <button role="tab" data-v="strategy" id="tab-strategy">Strategy</button>
+      <button role="tab" data-v="search" id="tab-search">Setup search</button>
+      <button role="tab" data-v="report" id="tab-report">Single report</button>
+      <button role="tab" data-v="data" id="tab-data">Data</button>
+    </nav>
+    <section id="view" role="tabpanel" tabindex="-1"></section>
+  </main>
+</div>
+<div id="tip" role="status"></div>
+<script>/*ENGINE*/</script>
+<script>/*DATA*/</script>
+<script>/*UI*/</script>
+</body>
+</html>

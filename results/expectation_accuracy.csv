@@ -1,0 +1,5 @@
+commodity,model,n,rmse,mae,bias,r2_vs_actual
+crude,seasonal,881,4946.148,3800.098,-39.522,0.017
+crude,forecast,881,4696.414,3624.029,-13.779,0.114
+gas,seasonal,881,44.258,30.914,-0.351,0.797
+gas,forecast,881,41.556,28.428,0.101,0.821
